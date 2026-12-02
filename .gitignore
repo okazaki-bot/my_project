@@ -14,6 +14,10 @@ env/
 dist/
 build/
 
+# ニュースレター制作用スクリプトは build/ 配下だが、Pythonのビルド成果物ではないので追跡する
+!lpaa-newsletter-eigyo/build/
+!lpaa-newsletter-okyakusama/build/
+
 # Environment / secrets
 .env
 .env.*
@@ -27,3 +31,11 @@ Thumbs.db
 
 # 独立repoで管理するデザイン案（別リポジトリ site-himeji-chuko）
 site-himeji-chuko/
+
+# 本体(LifeStep)は独立repo okazaki-bot/lifeplan-app で管理。資料には会話ログ等を含むので追跡しない
+life-plan-app/
+life-plan-app-資料/
+
+# 相続シミュレーターは独立repo okazaki-bot/inheritance-simulator で管理
+inheritance-simulator/
+lifeplan-accounts/

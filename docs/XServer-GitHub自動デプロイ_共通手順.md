@@ -27,6 +27,7 @@ XServerに自動デプロイするための**共通プレイブック**。新ツ
 - souzoku.lifeplanadvisor.or.jp（相続シミュレーター）
 - loan-deduction.lifeplanadvisor.or.jp（住宅ローン控除） repo: okazaki-bot/loan-deduction-simulator
 - loan-calc.lifeplanadvisor.or.jp（住宅ローンシミュレーター） repo: okazaki-bot/loan-calc-web
+- fin-calc.lifeplanadvisor.or.jp（金融電卓） repo: okazaki-bot/fin-calc
 
 ## 新ツールを公開する手順（テンプレ）
 

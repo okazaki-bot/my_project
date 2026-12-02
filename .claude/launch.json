@@ -2,76 +2,188 @@
   "version": "0.0.1",
   "configurations": [
     {
+      "name": "gyosei-2026",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "run",
+        "dev",
+        "--prefix",
+        "/Users/okazakimitsuruakira/Documents/my_project/gyosei-2026",
+        "--",
+        "--port",
+        "8793"
+      ],
+      "port": 8793
+    },
+    {
       "name": "loan-calc-web",
       "runtimeExecutable": "npx",
-      "runtimeArgs": ["serve", "/Users/okazakimitsuruakira/Documents/my_project/loan-calc-web", "-p", "8781", "--no-clipboard"],
+      "runtimeArgs": [
+        "serve",
+        "/Users/okazakimitsuruakira/Documents/my_project/loan-calc-web",
+        "-p",
+        "8781",
+        "--no-clipboard"
+      ],
       "port": 8781
     },
     {
       "name": "LA Tour App (static)",
       "runtimeExecutable": "npx",
-      "runtimeArgs": ["serve", "la_tour_app", "-p", "3000", "--no-clipboard"],
+      "runtimeArgs": [
+        "serve",
+        "la_tour_app",
+        "-p",
+        "3000",
+        "--no-clipboard"
+      ],
       "port": 3000
     },
     {
       "name": "horoscope",
       "runtimeExecutable": "npx",
-      "runtimeArgs": ["serve", "/Users/okazakimitsuruakira/Documents/horoscope-app", "-p", "8745", "--no-clipboard"],
+      "runtimeArgs": [
+        "serve",
+        "/Users/okazakimitsuruakira/Documents/my_project/horoscope",
+        "-p",
+        "8745",
+        "--no-clipboard"
+      ],
       "port": 8745
     },
     {
       "name": "life-plan-app",
       "runtimeExecutable": "npm",
-      "runtimeArgs": ["run", "dev", "--prefix", "/Users/okazakimitsuruakira/Documents/antirravity/life-plan-app", "--", "-p", "3210"],
+      "runtimeArgs": [
+        "run",
+        "dev",
+        "--prefix",
+        "/Users/okazakimitsuruakira/Documents/my_project/life-plan-app",
+        "--",
+        "-p",
+        "3210"
+      ],
       "port": 3210
     },
     {
       "name": "inheritance-simulator",
       "runtimeExecutable": "npx",
-      "runtimeArgs": ["serve", "inheritance-simulator", "-p", "8747", "--no-clipboard"],
+      "runtimeArgs": [
+        "serve",
+        "inheritance-simulator",
+        "-p",
+        "8747",
+        "--no-clipboard"
+      ],
       "port": 8747
     },
     {
       "name": "r8-kijutsu-app",
       "runtimeExecutable": "npx",
-      "runtimeArgs": ["serve", "行政書士R8予想問題集/app", "-p", "8748", "--no-clipboard"],
+      "runtimeArgs": [
+        "serve",
+        "行政書士R8予想問題集/app",
+        "-p",
+        "8748",
+        "--no-clipboard"
+      ],
       "port": 8748
     },
     {
       "name": "airdan",
       "runtimeExecutable": "npx",
-      "runtimeArgs": ["serve", "/Users/okazakimitsuruakira/Downloads", "-p", "8746", "--no-clipboard"],
+      "runtimeArgs": [
+        "serve",
+        "/Users/okazakimitsuruakira/Downloads",
+        "-p",
+        "8746",
+        "--no-clipboard"
+      ],
       "port": 8746
     },
     {
       "name": "tax-calc-web",
       "runtimeExecutable": "npx",
-      "runtimeArgs": ["serve", "/Users/okazakimitsuruakira/Documents/my_project/tax-calc-web", "-p", "8778", "--no-clipboard"],
+      "runtimeArgs": [
+        "serve",
+        "/Users/okazakimitsuruakira/Documents/my_project/tax-calc-web",
+        "-p",
+        "8778",
+        "--no-clipboard"
+      ],
       "port": 8778
     },
     {
       "name": "chuko-fudousan-design",
       "runtimeExecutable": "npx",
-      "runtimeArgs": ["serve", "/Users/okazakimitsuruakira/Documents/my_project/chuko-fudousan-site/design", "-p", "8790", "--no-clipboard"],
+      "runtimeArgs": [
+        "serve",
+        "/Users/okazakimitsuruakira/Documents/my_project/chuko-fudousan-site/design",
+        "-p",
+        "8790",
+        "--no-clipboard"
+      ],
       "port": 8790
     },
     {
       "name": "chuko-himeji-design",
       "runtimeExecutable": "npx",
-      "runtimeArgs": ["serve", "/Users/okazakimitsuruakira/Documents/my_project/chuko-fudousan-site/design-himeji", "-p", "8791", "--no-clipboard"],
+      "runtimeArgs": [
+        "serve",
+        "/Users/okazakimitsuruakira/Documents/my_project/chuko-fudousan-site/design-himeji",
+        "-p",
+        "8791",
+        "--no-clipboard"
+      ],
       "port": 8791
     },
     {
       "name": "site-himeji-chuko",
       "runtimeExecutable": "npx",
-      "runtimeArgs": ["serve", "/Users/okazakimitsuruakira/Documents/my_project/site-himeji-chuko", "-p", "8792", "--no-clipboard"],
+      "runtimeArgs": [
+        "serve",
+        "/Users/okazakimitsuruakira/Documents/my_project/site-himeji-chuko",
+        "-p",
+        "8792",
+        "--no-clipboard"
+      ],
       "port": 8792
     },
     {
       "name": "loan-web",
       "runtimeExecutable": "npx",
-      "runtimeArgs": ["serve", "/Users/okazakimitsuruakira/Documents/my_project/loan-deduction-web", "-p", "8777", "--no-clipboard"],
+      "runtimeArgs": [
+        "serve",
+        "/Users/okazakimitsuruakira/Documents/my_project/loan-deduction-web",
+        "-p",
+        "8777",
+        "--no-clipboard"
+      ],
       "port": 8777
+    },
+    {
+      "name": "kinyu-dentaku",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": [
+        "serve",
+        "/Users/okazakimitsuruakira/Documents/my_project/kinyu-dentaku",
+        "-p",
+        "8794",
+        "--no-clipboard"
+      ],
+      "port": 8794
+    },
+    {
+      "name": "lp-morishita-renovation",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": [
+        "serve",
+        "/Users/okazakimitsuruakira/Documents/my_project/lp-morishita-renovation",
+        "-p",
+        "8795",
+        "--no-clipboard"
+      ],
+      "port": 8795
     }
   ]
 }
