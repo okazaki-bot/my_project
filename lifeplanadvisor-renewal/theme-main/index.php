@@ -65,7 +65,7 @@
 						<li class="fx-col fx-col-25-xs fx-col-25-s"><img src="<?php echo get_template_directory_uri(); ?>/img/top/adviser_img04.jpg"></li>
 					</ul>
 					<ul class="advisers fx-row">
-						<li class="fx-col fx-col-25-xs fx-col-25-s"><img src="<?php echo get_template_directory_uri(); ?>/img/top/adviser_img05.jpg"></li>
+						<li class="fx-col fx-col-25-xs fx-col-25-s"><img src="<?php echo get_template_directory_uri(); ?>/img/top/adviser_img09.jpg"></li>
 						<li class="fx-col fx-col-25-xs fx-col-25-s"><img src="<?php echo get_template_directory_uri(); ?>/img/top/adviser_img06.jpg"></li>
 						<li class="fx-col fx-col-25-xs fx-col-25-s"><img src="<?php echo get_template_directory_uri(); ?>/img/top/adviser_img07.jpg"></li>
 						<li class="fx-col fx-col-25-xs fx-col-25-s"><img src="<?php echo get_template_directory_uri(); ?>/img/top/adviser_img08.jpg"></li>
