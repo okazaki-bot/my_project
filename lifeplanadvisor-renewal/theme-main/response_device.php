@@ -9,6 +9,6 @@
 <a class="link_button-nor" href="<?php echo home_url(); ?>/advisor/"><span>アドバイザー紹介はこちら</span></a>
 	</div>
 <div class="response_cons_right fx-col fx-col-100-xs fx-col-50-s">
-<img class="mb_30" src="<?php echo get_template_directory_uri(); ?>/img/common/response_map.png">
+<img class="mb_30" src="<?php echo get_template_directory_uri(); ?>/img/common/response_map_2026.png">
 </div>
 </div>
