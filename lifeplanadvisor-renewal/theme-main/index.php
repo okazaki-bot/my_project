@@ -1,47 +1,47 @@
 <?php get_header(); ?>
 
 	<main class="top">
-		<section class="mv">
-			<div id="slide" class="pc_none">
-				<ul>
-					<li><img src="<?php echo get_template_directory_uri(); ?>/img/top/slide_img01.webp" alt="" /></li>
-					<li><img src="<?php echo get_template_directory_uri(); ?>/img/top/slide_img02.webp" alt="" /></li>
-					<li><img src="<?php echo get_template_directory_uri(); ?>/img/top/slide_img03.webp" alt="" /></li>
-				</ul>
+		<?php list( $lpa_co_n, $lpa_ad_n ) = lpa_advisor_counts(); ?>
+		<section class="hero2">
+			<div class="hero2_photo" aria-hidden="true">
+				<img src="<?php echo get_template_directory_uri(); ?>/img/top/slide_img02.webp" alt="">
+				<img src="<?php echo get_template_directory_uri(); ?>/img/top/slide_img03.webp" alt="">
+				<img src="<?php echo get_template_directory_uri(); ?>/img/top/slide_img01.webp" alt="">
 			</div>
-			<div id="slide_pc" class="sp_none">
-				<ul>
-					<li><img src="<?php echo get_template_directory_uri(); ?>/img/top/slide_img01_pc.webp" alt="" /></li>
-					<li><img src="<?php echo get_template_directory_uri(); ?>/img/top/slide_img02_pc.webp" alt="" /></li>
-					<li><img src="<?php echo get_template_directory_uri(); ?>/img/top/slide_img03_pc.webp" alt="" /></li>
-				</ul>
-			</div>
-			<div class="contentArea__inner">
-				<div class="mv_txt">
-					<img src="<?php echo get_template_directory_uri(); ?>/img/top/mv_toptxt.png" class="tit_img mb_30" alt="人生とお金のことを真剣に考えてみませんか？">
-					<p class="normal_txt mb_15">結婚・マイホーム・子どもの進学・自分たちの老後・・・<br>人生には思っているよりもお金がかかります。<br>ライフプランとは、その時々に必要なご家族の予算を年表形式に描き、<br class="sp_none">見える化をすることです。<br>あなたは将来どのような生活を送りたいでしょうか？<br>長い人生、しっかりと先を見据えて備えましょう。</p>
-					<a href="<?php echo home_url(); ?>/about/" class="link_button-nor"><span>当協会についてはこちら</span></a>
+			<div class="contentArea__inner hero2_inner">
+				<div class="hero2_txt">
+					<p class="sec_eyebrow">LIFE PLAN ADVISOR</p>
+					<h1 class="hero2_tit"><em>人生</em>と<em>お金</em>のことを、<br>真剣に考えてみませんか？</h1>
+					<p class="hero2_lead">結婚・マイホーム・子どもの進学・自分たちの老後・・・<br>人生には思っているよりもお金がかかります。<br>ライフプランとは、その時々に必要なご家族の予算を年表形式に描き、<br class="sp_none">見える化をすることです。<br>長い人生、しっかりと先を見据えて備えましょう。</p>
+					<div class="hero2_btns">
+						<a href="<?php echo home_url(); ?>/advisor/" class="link_button-str"><span>お近くのアドバイザーを探す</span></a>
+						<a href="<?php echo home_url(); ?>/about/" class="hero2_ghost"><span>当協会について</span></a>
+					</div>
+					<ul class="hero2_stats">
+						<li><span class="num"><?php echo (int) $lpa_co_n; ?></span><span class="unit">社</span><span class="lbl">全国の加盟店</span></li>
+						<li><span class="num"><?php echo (int) $lpa_ad_n; ?></span><span class="unit">名</span><span class="lbl">アドバイザー</span></li>
+						<li><span class="num">0</span><span class="unit">円</span><span class="lbl">相談は何度でも無料</span></li>
+					</ul>
 				</div>
 			</div>
 		</section>
 
-		<section class="three_purpose">
-			<div class="contentArea__inner fx-row">
-				<div class="fx-col fx-col-100-xs fx-col-33-s">
-					<a href="<?php echo home_url(); ?>/house/" class="house_purchase hvr-sweep-to-top">
-						<p class="purpose_tit" data-mh="purpose">住宅購入を検討されている方</p>
+		<section class="purpose2">
+			<div class="contentArea__inner">
+				<p class="sec_eyebrow t_align-center">FOR YOU</p>
+				<h2 class="tit_type01 t_align-center mb_30">人生の三大支出、いっしょに考えます</h2>
+				<div class="purpose2_list">
+					<a href="<?php echo home_url(); ?>/house/" class="purpose2_card">
+						<img src="<?php echo get_template_directory_uri(); ?>/img/about/event01_img.webp" width="680" height="480" alt="" loading="lazy">
+						<span class="purpose2_body"><span class="purpose2_tag">住宅購入とお金</span><span class="purpose2_tit">住宅購入を検討されている方</span><span class="purpose2_more">くわしく見る</span></span>
 					</a>
-				</div>
-
-				<div class="fx-col fx-col-100-xs fx-col-33-s">
-					<a href="<?php echo home_url(); ?>/education/" class="have_child hvr-sweep-to-top">
-						<p class="purpose_tit" data-mh="purpose">お子さんがいらっしゃる方</p>
+					<a href="<?php echo home_url(); ?>/education/" class="purpose2_card">
+						<img src="<?php echo get_template_directory_uri(); ?>/img/about/event02_img.webp" width="680" height="480" alt="" loading="lazy">
+						<span class="purpose2_body"><span class="purpose2_tag">教育とお金</span><span class="purpose2_tit">お子さんがいらっしゃる方</span><span class="purpose2_more">くわしく見る</span></span>
 					</a>
-				</div>
-
-				<div class="fx-col fx-col-100-xs fx-col-33-s">
-					<a href="<?php echo home_url(); ?>/old/" class="worry_old hvr-sweep-to-top">
-						<p class="purpose_tit" data-mh="purpose">老後が心配な方</p>
+					<a href="<?php echo home_url(); ?>/old/" class="purpose2_card">
+						<img src="<?php echo get_template_directory_uri(); ?>/img/about/event03_img.webp" width="680" height="480" alt="" loading="lazy">
+						<span class="purpose2_body"><span class="purpose2_tag">老後とお金</span><span class="purpose2_tit">老後が心配な方</span><span class="purpose2_more">くわしく見る</span></span>
 					</a>
 				</div>
 			</div>
@@ -53,6 +53,7 @@
 				
 				
 				<div class="lifeplan_cons_left cf">
+					<p class="sec_eyebrow">ADVISOR</p>
 					<h3 class="tit_type01 mb_30">
 						全国各地ライフプランアドバイザーに<br class="sp_none">どんなことでもお気軽にご相談ください。
 					</h3>
@@ -71,7 +72,6 @@
 					</ul>
 				</div>
 				<div class="lifeplan_cons_right">
-					<?php list( $lpa_co_n, $lpa_ad_n ) = lpa_advisor_counts(); ?>
 					<div class="lpa_map mb_30">
 						<img src="<?php echo get_template_directory_uri(); ?>/img/top/map_img_notext.webp" width="691" height="695" alt="全国のライフプランアドバイザー所属エリア">
 						<p class="lpa_map_count"><span>全国<b><?php echo (int) $lpa_co_n; ?></b>社</span><span>アドバイザー<b><?php echo (int) $lpa_ad_n; ?></b>名</span><span>所属中</span></p>
@@ -84,7 +84,8 @@
 		<section class="what_lifeplan">
 				<div class="contentArea__inner">
 					<div class="lifeplan_left">
-						<h2 class="tit_type02 mb_15 font_mincho">ライフプランとは<br>人生における優先順位を決めること</h2>
+						<p class="sec_eyebrow">LIFE PLAN</p>
+						<h2 class="tit_type02 mb_15">ライフプランとは<br>人生における優先順位を決めること</h2>
 						<p class="mb_30">優先順位を決めるということは、将来必要となる資金を予測し、逆算することです。<br>人生の３大資金（教育資金・住宅購入資金・老後の資金）で無理のない計画を立てるためには、アドバイザーと共に、将来のことについてしっかりと考え、お金の裏付けを取る必要があります。行き当たりばったりではなく、その都度修正しながらライフプランを組み、人生に補助線を入れましょう。</p>
 					</div>
 					<div class="lifeplan_right">
@@ -104,6 +105,7 @@
 
 		<section class="about_cont">
 				<div class="contentArea__inner">
+					<p class="sec_eyebrow t_align-center">ABOUT</p>
 					<h3 class="tit_type01 t_align-center mb_30">当協会について</h3>
 					<p class="mb_30 t_align-center">ライフプランアドバイザー協会は、保険代理店やFPコンサルタント、住宅会社などが集まり、<br>
 					お客様それぞれの人生の見通しを明らかにし、安心・安全な資金計画を立てることができるアドバイザーを養成する活動をしています。</p>
@@ -150,6 +152,7 @@
 
 		<section class="voice_cont">
 				<div class="contentArea__inner">
+					<p class="sec_eyebrow t_align-center">VOICE</p>
 					<h3 class="tit_type01 t_align-center mb_60">お客様の声</h3>
 					<div class="voice_list fx-row">
 						<div class="voice_box mb_30 fx-col fx-col-100-xs fx-col-50-s">
@@ -199,7 +202,8 @@
 		<section class="info_cont">
 				<div class="info_link contentArea__inner fx-row">
 					<div class="info fx-col fx-col-100-xs fx-col-100-s">
-						<h3 class="mb_30 eng">INFO<span>活動情報</span></h3>
+						<p class="sec_eyebrow">NEWS</p>
+						<h3 class="tit_type01 mb_30">活動情報</h3>
 							<ul class="fx-row">
 							<?php
 							  $args = array(

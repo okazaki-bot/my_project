@@ -143,8 +143,14 @@
 					<div class="link_area">
 						<ul>
 							<li><a href="<?php echo home_url(); ?>/inquiry/" class="link_button-str"><span>協会加入希望の方はこちら</span></a></li>
-							<li><a href="<?php echo home_url(); ?>/seminar/" class="link_button-nor"><span>セミナー情報</span></a></li>
-                            <li><a href="<?php echo home_url(); ?>/cubic/" class="link_button-str"><span>CUBIC</span></a></li>
+							<li class="member_drop">
+								<button type="button" class="member_drop_btn" aria-haspopup="true">協会加盟店の方はこちら</button>
+								<ul class="member_drop_menu">
+									<li><a href="<?php echo home_url(); ?>/seminar/">マネーセミナー</a></li>
+									<li><a href="<?php echo home_url(); ?>/cubic/">CUBIC適性検査</a></li>
+									<li><a href="<?php echo home_url(); ?>/members_downloadpage/">ニュースレターDL</a></li>
+								</ul>
+							</li>
 						</ul>
 					</div>
 				</div>
