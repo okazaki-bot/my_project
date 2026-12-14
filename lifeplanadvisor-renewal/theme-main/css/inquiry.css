@@ -1,0 +1,269 @@
+@charset "UTF-8";
+
+.inquiry .other_mv{
+	background: url(../img/inquiry/inquiry_bg.webp) no-repeat;
+	background-size: cover;
+	background-position: center center;
+}
+.inquiry .content_box{
+	margin: 0 0 60px;
+}
+.inquiry_txt {
+	margin-bottom: 45px;
+}
+.inquiry_txt p{
+	line-height: 21px;
+}
+.inquiry_txt p:first-child {
+	margin-bottom: 25px;
+}
+.inquiry form table {
+	width: 100%;
+}
+.inquiry form table tr {
+	border-bottom: 1px solid #e3e8ee;
+}
+.inquiry form table tr td {
+	display: block;
+	width: 100%;
+}
+.inquiry form table tr td:first-child {
+    padding: 30px 15px 0;
+	vertical-align: middle;
+}
+.inquiry form table tr td:last-child {
+	position: relative;
+    padding: 30px 15px 20px;
+}
+.inquiry form table tr td:last-child .address_box {
+    margin-bottom: -20px;
+}
+.inquiry form table tr td:last-child .address_box dt {
+    margin: 0 0 10px;
+}
+.inquiry form table tr td:last-child .address_box dd {
+    margin: 0 0 15px;
+}
+.inquiry form table tr td:last-child .address_box dd:last-child {
+    margin-bottom: 0;
+}
+.inquiry form table tr td p span {
+	width: 100%;
+	display: inline-block;
+	margin-bottom: 10px;
+}
+.inquiry input,
+.inquiry select,
+.inquiry textarea {
+    width: 100%;
+    border: none;
+    background-color: #eeeeee;
+    padding: 10px;
+    border-radius: 0;
+    -webkit-appearance: none;
+    -ms-appearance: none;
+    appearance: none;
+    outline: none;
+}
+.inquiry input,
+.inquiry select {
+    max-width: 500px;
+    height: 40px ;
+}
+.inquiry select {
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    background-image: url(../img/inquiry/form_arrow.png);
+    background-repeat: no-repeat;
+    background-position: right 10px bottom 50%;
+}
+.inquiry textarea {
+    width: 100%;
+    height: 230px;
+    resize: none;
+}
+.inquiry .input_150 {
+	max-width: 150px;
+	width: 100%;
+}
+.inquiry .input_250 {
+	max-width: 250px;
+	width: 100%;
+}
+.inquiry .personal {
+    margin: 0 0 60px;
+	padding: 25px 15px 30px;
+    margin-top: 60px;
+    border-top: 1px solid #e3e8ee;
+    border-bottom: 1px solid #e3e8ee;
+}
+.inquiry .personal p:first-child {
+	text-align: center;
+    font-size: 18px;
+    color: #1f3a5f;
+    margin-bottom: 15px;
+}
+.inquiry .personal .mwform-checkbox-field {
+	display: block;
+	width: 100%;
+	text-align: center;
+	font-size: 16px;
+	margin-top: 20px;
+}
+.inquiry .personal .mwform-checkbox-field label {
+    position: relative;
+    display: block;
+    width: 100%;
+    max-width: 290px;
+    margin: 0 auto;
+    padding: 20px 0;
+    background: #eee;
+    cursor: pointer;
+}
+.inquiry .personal .mwform-checkbox-field label input {
+    display: none;
+}
+.inquiry .personal .mwform-checkbox-field label span {
+	font-weight: bold;
+}
+.inquiry .personal .mwform-checkbox-field label span::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 15px;
+    width: 23px;
+    height: 23px;
+    margin-top: -12px;
+    background-image: url(../img/inquiry/check_off.png);
+    background-repeat: no-repeat;
+}
+    /* チェックボックス選択時 */
+    .inquiry .personal .mwform-checkbox-field label input:checked + span::before {
+        background-image: url(../img/inquiry/check_on.png);
+    }
+
+    /* 確認画面用 */
+    .inquiry .mw_wp_form_confirm .personal .consent {
+        padding: 30px 0 0;
+        text-align: center;
+    }
+    .inquiry .mw_wp_form_confirm .personal .consent > span {
+        display: inline-block;
+        max-width: 290px;
+        width: 100%;
+        padding: 20px 40px;
+        background: #eee url(../img/inquiry/check_on.png) no-repeat 15px 50%;
+    }
+.inquiry input[type="submit"] {
+    margin: 0 auto 30px;
+    display: block;
+    padding: 30px 0;
+    font-size: 16px;
+    line-height: 5px;
+    color: #fff;
+    background: #1f3a5f;
+    max-width: 280px;
+    width: 100%;
+    cursor: pointer;
+    -webkit-appearance: none;
+    -ms-appearance: none;
+    appearance: none;
+}
+.inquiry input.back {
+    padding: 5px 0;
+    background: #bbb;
+}
+.inquiry .must {
+	font-size: 12px;
+	color: #16293f;
+	background: #f4f7fa;
+	padding: 7px 15px;
+	margin-right: 10px;
+}
+.inquiry_thanks .inquiry_txt {
+    text-align: center;
+}
+
+
+@media screen and (min-width:768px){
+    .inquiry form table tr td {
+        display: inline-block;
+    }
+    .inquiry form table tr td:first-child {
+        position: relative;
+        /*display: table-cell;*/
+        min-width: 237px;
+        width: 30%;
+        padding: 0 30px 0 95px;
+    	vertical-align: middle;
+    }
+    .inquiry form table tr td:last-child {
+        display: inline-block;
+        width: 69%;
+        min-height: 60px;
+        padding: 20px 30px;
+        vertical-align: middle;
+    }
+    .inquiry form table tr td:last-child .address_box dt,
+    .inquiry form table tr td:last-child .address_box dd {
+    }
+    .inquiry form table tr td:last-child .address_box dt {
+        float: left;
+        clear: left;
+        width: 25%;
+        margin: 0;
+        padding: 10px 0;
+    }
+    .inquiry form table tr td:last-child .address_box dd {
+        margin: 0 0 15px 30%;
+    }
+        /* 確認画面用 */
+        .inquiry .mw_wp_form_confirm form table tr td:last-child .address_box dd {
+            padding: 13px 0;
+        }
+
+    .inquiry form table .address_box .address_area input,
+    .inquiry form table .address_box .address_num input {
+        max-width: none;
+    }
+    .inquiry form table tr td:last-child::before {
+    	content: "";
+        position: absolute;
+        width: 1px;
+        top: 15px;
+        bottom: 15px;
+        left: 0;
+        background: #e3e8ee;
+    }
+    .inquiry form table tr td:last-child .tel {
+        width: 18em;
+    }
+    .inquiry .personal .mwform-checkbox-field label {
+    	padding: 16px 0;
+    }
+    .inquiry input[type="submit"] {
+        padding: 24px 0;
+    }
+    .inquiry input.back {
+        padding: 10px 0;
+    }
+    .inquiry .must {
+        position: absolute;
+        top: 50%;
+        left: 30px;
+        -webkit-transform: translateY(-50%);
+        -moz-transform: translateY(-50%);
+        -ms-transform: translateY(-50%);
+        transform: translateY(-50%);
+    }
+}
+
+@media screen and (min-width: 992px){
+    .inquiry form table tr td:last-child .address_box dt {
+        width: 18%;
+    }
+    .inquiry form table tr td:last-child .address_box dd {
+        margin-left: 20%;
+    }
+}

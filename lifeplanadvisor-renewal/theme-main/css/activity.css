@@ -1,0 +1,101 @@
+@charset "UTF-8";
+
+.activity_list{
+	padding: 0 15px;
+}
+.activity_title{
+	color: #1f3a5f;
+	font-size: 18px;
+	margin-bottom: 15px;
+	display: inline-block;
+	transition: .2s;
+}
+.activity_list .time{
+	margin: 0 0 15px;
+	font-size: 14px;
+}
+.activity_content{
+	margin-top: 0;
+}
+.activity_content ul li{
+	font-size: 12px;
+	line-height: 1.4;
+}
+.activity_list .fx-row {
+	padding: 15px 0;
+	border-bottom:1px dotted #e3e8ee;
+
+}
+
+@media screen and (min-width:768px){
+	.activity_list li:first-child .time,
+	.activity_list li:first-child .activity_content{
+		margin-top: 5px;
+	}
+	.activity_list .time{
+		margin: 0;
+	}
+	.activity_title:hover{
+		color: #bbb;
+	}
+	.activity_content ul li{
+		float: left;
+	}
+	.activity_content ul::after{
+		content: "";
+		clear: both;
+		display: block;
+	}
+}
+
+
+
+
+/* 個別投稿ページ用
+------------------------------------*/
+.activity-single {
+	margin-bottom: 60px;
+}
+.teacher_name {
+	margin-right: 25px;
+}
+/* 2026-12 リニューアル：カテゴリータブ・受付中/終了ラベル
+------------------------------------*/
+.act_tabs{
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	padding: 0 15px;
+}
+.act_tabs a{
+	display: block;
+	padding: 6px 16px;
+	border: 1px solid #1f3a5f;
+	border-radius: 20px;
+	color: #1f3a5f;
+	font-size: 13px;
+	text-decoration: none;
+}
+.act_tabs a.is-current,
+.act_tabs a:hover{
+	background: #1f3a5f;
+	color: #fff;
+}
+.act_meta{
+	margin: 0 0 6px;
+	line-height: 1;
+}
+.act_badge,
+.act_cat{
+	display: inline-block;
+	font-size: 11px;
+	padding: 3px 8px;
+	margin-right: 6px;
+	border-radius: 3px;
+	vertical-align: middle;
+}
+.act_badge-open{ background: #e8541e; color: #fff; }
+.act_badge-closed{ background: #bbb; color: #fff; }
+.act_cat{ border: 1px solid #ccc; color: #555; }
+.footer_nav02 .footer_heading{ margin-top: 10px; }
+.act_detail li{ font-size: 14px; line-height: 1.8; }

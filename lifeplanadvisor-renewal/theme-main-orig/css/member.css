@@ -1,0 +1,69 @@
+@charset "UTF-8";
+
+.member .other_mv{
+	height: 0;
+}
+.member .tit_type04{
+	margin-top: 60px;
+}
+.member .link_box{
+	margin-top: 30px;
+}
+.member .link_box .box > div{
+	padding: 30px;
+	background: #e8f1f8;
+}
+.member .link_box .box > div:first-child{
+	margin-bottom: 30px;
+}
+.member .link_box .ttl{
+	display: block;
+	margin-bottom: 20px;
+	font-size: 18px;
+	color: #2772c7;
+	font-style: normal;
+	text-align: center;
+}
+.member .link_box .link_button-nor{
+	width: 100%;
+}
+.member .link_box .btn_area li:first-child{
+	margin-bottom: 15px;
+}
+
+
+@media screen and (min-width:768px){
+	.member .link_box{
+		display: table;
+		width: 100%;
+	}
+	.member .link_box .box{
+		display: table-cell;
+	}
+	.member .link_box .box:first-child{
+		width: 35%;
+	}
+	.member .link_box .box:last-child{
+		width: 65%;
+	}
+	.member .link_box .box:last-child > div{
+		margin-left: 30px;
+	}
+	.member .link_box .box > div:first-child{
+		margin-bottom: 0;
+	}
+	.member .link_box .btn_area::after{
+		content: "";
+		clear: both;
+		display: block;
+	}
+	.member .link_box .btn_area li:first-child{
+		float: left;
+		width: 47.8%;
+		margin-bottom: 0;
+	}
+	.member .link_box .btn_area li:last-child{
+		float: right;
+		width: 47.8%
+	}
+}

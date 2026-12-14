@@ -1,0 +1,379 @@
+@charset "UTF-8";
+
+.other_mv {
+  height: 400px;
+}
+
+.f_size16 {
+  font-size: 16px;
+}
+
+/*テキストカラー変更*/
+.txt_change01 {
+  color: #2c74c4;
+}
+
+
+/*リンク色変更*/
+.link_color01 {
+  color: #2772c7;
+  border-bottom: 1px solid #aac0e4;
+  padding-bottom: 5px;
+}
+
+
+
+.contentArea__inner.other {
+  margin-bottom: 60px;
+}
+
+.sample .other_mv {
+  background: url(../img/sample/page_sample-bk.png) no-repeat;
+  background-size: cover;
+  background-position: center center;
+}
+
+.other_tit {
+  background: #e8f1f8;
+  padding: 60px 0;
+  margin-top: 60px;
+}
+h2.tit_type03 {
+  font-size: 36px;
+  color: #2c74c4;
+  margin-bottom: 15px;
+}
+.other_tit p {
+  font-size: 16px;
+  color: #bbbbbb;
+}
+
+.tit_type04 {
+  padding: .25em 0 .5em .75em;
+  border-left: 5px solid #2772c7;
+  border-bottom: 1px solid #ccc;
+  font-size: 20px;
+  margin-bottom: 25px;
+  line-height: 1.5;
+}
+
+.tit_type05 {
+  padding: 15px 20px;
+  border-bottom: 2px solid #2772c7;
+  background: #e8f1f8;
+  font-size: 18px;
+  margin-bottom: 15px;
+  color: #2772c7;
+}
+
+
+@media screen and (min-width:768px){
+.other_tit {
+  background: #e8f1f8;
+  padding: 60px 0;
+  margin-top: 170px;
+}
+}
+
+
+/*　テーブル
+-----------------------------------*/
+
+.common_table {
+  width: 100%;
+}
+
+.common_table th,
+.common_table td {
+  display: block;
+  width: 100%;
+  padding: 30px 15px;
+}
+
+.common_table table {
+  width: 100%;
+  font-size: 0.92em;
+  margin-bottom: 1.5em;
+  border-top: 1px solid #185293;
+  }
+  .common_table table caption {
+    margin: 0 0 7px;
+    font-size: 0.75em;
+    color: #9fa6b4;
+    text-transform: uppercase;
+  }
+
+  .common_table tr {
+  border-bottom: 1px solid #185293;
+  }
+  .common_table tr.first_tr {
+    border-top: 1px solid #185293;
+  }
+
+  .common_table td {
+  background: #fff;
+  background: rgba(255, 255, 255, 0.6);
+  }
+  .common_table td input{
+  margin:3px 0;
+  }
+  .common_table th {
+      text-align: left;
+      background: #e8f1f8;
+  }
+
+@media screen and (min-width:768px){
+  .common_table table {
+  width: 100%;
+  font-size: 0.92em;
+  margin-bottom: 1.5em;
+  border-top: 1px solid #185293;
+  }
+  .common_table table caption {
+    margin: 0 0 7px;
+    font-size: 0.75em;
+    color: #9fa6b4;
+    text-transform: uppercase;
+    letter-spacing: 1px; 
+  }
+
+  .common_table tr {
+  border-bottom: 1px solid #185293;
+  }
+  .common_table tr.first_tr {
+    border-top: 1px solid #185293;
+  }
+
+  .common_table td {
+  padding: .8em 30px;
+  background: #fff;
+  display: table-cell;
+  background: rgba(255, 255, 255, 0.6);
+  }
+  .common_table td input{
+  margin:3px 0;
+  }
+  .common_table th {
+  padding: 30px;
+      width: 25%;
+      text-align: left;
+      background: #e8f1f8;
+      display: table-cell;
+  }
+}
+
+
+
+.common_strong_btn01 {
+  padding: 15px 20px;
+  background: #e56330;
+  color: #fff;
+  display: inline-block;
+}
+
+.common_strong_btn02 {
+  padding: 15px 20px;
+  background: #e56330;
+  color: #fff;
+  display: inline-block;
+}
+
+.common_normal_btn01 {
+  padding: 15px 20px;
+  background: #2c74c4;
+  color: #fff;
+  display: inline-block;
+}
+
+.common_normal_btn02 {
+  padding: 15px 20px;
+  background: #2c74c4;
+  color: #fff;
+  display: inline-block;
+}
+
+.common_small_btn {
+  font-size: 12px;
+  padding: 8px 10px;
+  background-color: #eeeeee;
+  display: inline-block;
+  transition: 0.3s;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.common_small_btn:hover {
+  font-size: 12px;
+  padding: 8px 10px;
+  background-color: #d5d5d5;
+}
+
+
+.common_list {
+  border: 1px solid #eee;
+  display: inline-block;
+  padding: 30px;
+}
+
+.common_list li {
+  border-bottom: 2px dotted #3f84c0;
+  padding: 15px 0;
+}
+
+.common_list ol li:before {
+  content: ""counter(number)"";
+   counter-increment: number;
+    font-size: 28px;
+    font-weight: bold;
+    margin-right: 5px;
+    background: #185293;
+    border-radius: 52%;
+    font-size: 16px;
+    padding: 8px 10px;
+    color: #fff;
+    display: inline-block;
+}
+
+
+.common_annotation {
+  font-size: 12px;
+  color: #bbb;
+}
+
+
+/*レスポンスデバイス*/
+
+.response_cons {
+  background: #e8f1f8;
+  margin-left: 0px;
+  margin-right: 0;
+  padding: 10px;
+}
+
+.response_cons .tit_type01 {
+  font-size:20px;
+}
+
+.response_cons .tit_type01:before {
+  content: "";
+  background: url(../img/common/free_consul_ico.png) no-repeat;
+  width: 70px;
+  height: 70px;
+  display: inline-block;
+    background-size: contain;
+    margin-right: 10px;
+    vertical-align: middle;
+}
+
+.response_cons_left {
+  margin-bottom:30px;
+}
+
+.response_cons_left span.title_inner {
+    display: inline-block;
+    width: 65%;
+    vertical-align: middle;
+}
+
+.response_cons_left .link_button-nor {
+  width: 100%;
+  float: none;
+  margin:auto;
+  font-size: 16px;
+}
+
+
+
+
+
+@media screen and (min-width:768px){
+
+  .response_cons_left {
+    margin-bottom:0;
+  }
+
+.response_cons_left span.title_inner {
+    display: inline-block;
+    width: 70%;
+    vertical-align: middle;
+}
+.response_cons_left .link_button-nor {
+  width: 285px;
+  float: right;
+  font-size: 16px;
+}
+
+.consul_pattern {
+ margin-top: -15px;
+}
+
+.response_cons_left span.title_inner {
+    display: inline-block;
+    width: 70%;
+    vertical-align: middle;
+}
+.response_cons .tit_type01:before {
+  content: "";
+  background: url(../img/common/free_consul_ico.png) no-repeat;
+  width: 80px;
+  height: 80px;
+  display: inline-block;
+    background-size: contain;
+    margin-right: 15px;
+    vertical-align: middle;
+}
+
+
+}
+
+
+/*パンくず
+-----------------------------------------*/
+.breadcrumbs {
+  padding: 15px 0;
+  background: #eeeeee;
+  font-size: 12px;
+}
+
+.home span {
+  position: relative;
+  display: inline-block;
+  margin-left: 20px;
+}
+
+.home span:before {
+  content: "";
+  background: url(../img/common/home_ico.png) no-repeat;
+  height: 13px;
+  width: 13px;
+  background-size: contain;
+  display: inline-block;
+  margin-right: 7px;
+  vertical-align: bottom;
+  position:absolute;
+  top: 0;
+  bottom: 0;
+  left: -20px;
+}
+
+
+/*お客様の声
+-----------------------------------------*/
+.voice_txt {
+  background: url(../img/common/border.png) repeat bottom left;
+  line-height: 37px;
+  margin: 0px;
+  line-height: 38px;
+}
+.marker {
+  background: #e8f1f8;
+  padding: 5px 2px;
+}
+
+@media screen and (min-width:768px){
+  .voice p.voice_txt {
+    line-height: 37px;
+  }
+}
+
+
+

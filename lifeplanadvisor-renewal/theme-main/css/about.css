@@ -1,0 +1,231 @@
+@charset "UTF-8";
+
+.about .sp_none{
+	display: none;
+}
+.about .other_mv{
+	background: url(../img/about/about_bg.webp) no-repeat;
+	background-size: cover;
+	background-position: center center;
+}
+.about .content_box{
+	margin: 0 0 60px;
+}
+.about .content_box .text_area{
+	margin: 0 0 30px;
+}
+.about .img_box {
+	line-height: 0;
+}
+.about .text_area p{
+	margin-bottom: 30px;
+}
+.about .text_area p:last-child{
+	margin: 0;
+}
+.about .text_area em{
+	font-style: normal;
+}
+.about .pagenav{
+	margin: 0 0 60px;
+}
+.about .pagenav a{
+	display: block;
+	position: relative;
+}
+.about .pagenav a .link{
+	margin-top: -2px;
+	padding: 20px 10px;
+	color: #fff;
+	font-size: 20px;
+	text-align: center;
+}
+.about .pagenav a .link p{
+	width: 60%;
+	height: 30px;
+	margin: 20px auto 0;
+	font-size: 14px;
+	line-height: 30px;
+}
+.about .pagenav li:nth-child(2) .link{
+	background: #57bfdd;
+}
+.about .pagenav li:nth-child(3) .link{
+	background: #fea4b9;
+}
+.about .pagenav li:nth-child(4) .link{
+	background: #2dbb88;
+}
+.about .pagenav li:nth-child(2) .link p{
+	background: #0e8cb0;
+}
+.about .pagenav li:nth-child(3) .link p{
+	background: #d7758c;
+}
+.about .pagenav li:nth-child(4) .link p{
+	background: #2a9f75;
+}
+
+.about .book_list{
+	margin-top: -45px;
+	margin-left: -30px;
+}
+.about .book_list::after{
+	content: "";
+	clear: both;
+	display: block;
+}
+.about .book_list li{
+	float: left;
+	width: 50%;
+	margin: 60px 0 0;
+}
+.about .book_list li > div{
+	margin-left: 30px;
+	text-align: center;
+}
+.about .book_list li img{
+	width: 82px;
+}
+.about .book_list li b{
+	display: block;
+	margin:  10px 0 20px;
+	font-weight: bold;
+	text-align: left;
+	font-size: 12px;
+	line-height: 1.3;
+}
+.about .book_list li .link_button-nor{
+	display: block;
+	padding: 8px;
+}
+
+@media screen and (min-width:768px){
+	.about .pc_none{
+		display: none;
+	}
+	.about .sp_none{
+		display: block;
+	}
+	.about .content_box .text_area{
+		margin: 0 0 60px;
+	}
+	.about .content_box figure{
+		float: right;
+		margin: 0 0 30px 30px;
+		width: 525px;
+	}
+	.about .pagenav{
+		padding: 0 0 48px;
+	}
+	.about .pagenav a .link{
+		position: absolute;
+		bottom: -48px;
+		width: 100%;
+		padding: 0 10px;
+		min-height: 50px;
+		line-height: 50px;
+	}
+	.about .pagenav a .link p{
+		margin: 0 auto;
+		height: 0;
+		transform: scaleY(0);
+		-webkit-backface-visibility:hidden;
+		backface-visibility:hidden;
+		overflow:hidden;
+		transition: .3s;
+	}
+	.about .pagenav a:hover .link p{
+		display: block;
+		margin-bottom: 20px;
+		height: 30px;
+		line-height: 30px;
+		transform: scaleY(1);
+		-webkit-backface-visibility:hidden;
+		backface-visibility:hidden;
+		overflow:hidden;
+	}
+	.about .profile{
+		margin: 0 0 30px;
+	}
+	.about .profile_box .license{
+		margin: 30px 0 0;
+		padding: 30px;
+		background: #eee;
+		font-size: 12px;
+	}
+	.about .profile_box .license .ttl{
+		font-size: 16px;
+		font-weight: bold;
+	}
+	.about .profile_box .license li{
+		margin-top: 6px;
+		text-indent: -1em;
+		margin-left: 1em;
+		line-height: 1.2;
+	}
+
+	.about .book_list li{
+		width: 20%;
+	}
+}
+
+/* 調整後、削除
+-------------------------------------------- */
+.txt_label{
+	margin: 0 1px;
+	padding: 3px 2px;
+}
+
+/* 当協会について（top.cssより引用） */
+.about_cont {
+	padding:60px 0;
+}
+
+.director_name {
+	font-size: 20px;
+}
+.director_name .f_size32 {
+	display: inline-block;
+	margin:0 15px;
+}
+
+.profile_box {
+	border-top:1px solid #e3e8ee;
+	padding: 35px 0 30px 0;
+	position: relative;
+	border-bottom:1px solid #e3e8ee;
+	margin-bottom: 15px;
+}
+
+.profile_box .sub_tit01 {
+	background: #fff;
+	padding:0 15px 15px 0;
+	position: absolute;
+	top: -15px;
+	left: 0;
+}
+@media screen and (min-width:768px){
+	.profile_box .normal_txt {
+		font-size: 12px;
+	}
+}
+/* 表紙画像が未設定の書籍（書名入りカード） */
+.book_nocover{
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	box-sizing: border-box;
+	width: 82px;
+	aspect-ratio: 164 / 236;
+	margin: 0 auto;
+	padding: 6px;
+	background: linear-gradient(160deg, #2a9f75, #1f7a5a);
+	color: #fff;
+	font-size: 10px;
+	font-weight: bold;
+	line-height: 1.35;
+	text-align: center;
+	border-radius: 2px;
+	box-shadow: 0 1px 3px rgba(0,0,0,.2);
+}

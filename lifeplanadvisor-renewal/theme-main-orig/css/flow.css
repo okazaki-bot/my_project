@@ -1,0 +1,46 @@
+@charset "UTF-8";
+
+.flow .sp_none{
+	display: none;
+}
+
+.flow .content_box{
+	margin: 0 0 60px;
+}
+.flow .content_box .text_area{
+	margin: 0 0 30px;
+}
+.flow .content_box figure{
+	margin: 0 0 30px;
+}
+.flow .text_area{
+	margin-bottom: 60px;
+}
+.flow .text_area p{
+	margin-bottom: 30px;
+}
+.flow .text_area strong{
+	display: block;
+	line-height: 1.4;
+	margin-bottom: 30px;
+}
+.flow .text_area p:last-child{
+	margin: 0;
+}
+.flow .text_area em{
+	font-style: normal;
+}
+
+@media screen and (min-width:768px){
+	.flow .pc_none{
+		display: none;
+	}
+	.flow .sp_none{
+		display: block;
+	}
+	.flow .content_box figure{
+		float: right;
+		margin: 0 0 30px 30px;
+		width: 525px;
+	}
+}

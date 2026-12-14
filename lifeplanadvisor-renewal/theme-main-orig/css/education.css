@@ -1,0 +1,52 @@
+@charset "UTF-8";
+
+.education .sp_none{
+	display: none;
+}
+.education .other_mv {
+	background: url(../img/education/education_bg.jpg) no-repeat;
+	background-size: cover;
+	background-position: center center;
+}
+.education .content_box{
+	margin: 0 0 60px;
+}
+.education .content_box .text_area{
+	margin: 0 0 30px;
+}
+.education .text_area p{
+	margin-bottom: 30px;
+}
+.education .text_area p:last-child{
+	margin: 0;
+}
+.education .text_area em{
+	font-style: normal;
+}
+.education .consul_box{
+	margin: 0 0 60px;
+}
+.education .consul_box .text_area strong{
+	display: block;
+	color: #2c74c4;
+	margin-bottom: 30px;
+	font-size: 16px;
+	line-height: 1.3;
+}
+
+@media screen and (min-width:768px){
+	.education .pc_none{
+		display: none;
+	}
+	.education .sp_none{
+		display: block;
+	}
+	.education .content_box .text_area{
+		margin: 0 0 60px;
+	}
+	.education .content_box figure{
+		float: right;
+		margin: 0 0 0 30px;
+		width: 525px;
+	}
+}

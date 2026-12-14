@@ -1,0 +1,195 @@
+@charset "UTF-8";
+/* ==========================================================
+   デザイン見直し 案A「信頼感・すっきり」（2026-12）
+   - 既存CSSの後に読み込み、全ページ共通の見た目を上書きする
+   - 色: 紺 #1f3a5f / 濃紺 #16293f / オレンジ #e8541e / 淡色 #f4f7fa / 線 #e3e8ee
+   - 文字: Noto Sans JP。本文は標準の太さ、見出し・ボタンだけ太字
+   ========================================================== */
+
+:root {
+  --lpa-navy: #1f3a5f;
+  --lpa-navy-dark: #16293f;
+  --lpa-orange: #e8541e;
+  --lpa-orange-dark: #c9440f;
+  --lpa-pale: #f4f7fa;
+  --lpa-line: #e3e8ee;
+  --lpa-text: #2b3440;
+  --lpa-sub: #5b6878;
+}
+
+/* ---------- 文字 ---------- */
+* {
+  font-family: "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
+}
+.eng,
+.eng * {
+  font-family: "Montserrat", "Noto Sans JP", sans-serif;
+}
+body {
+  font-weight: 400;
+  color: var(--lpa-text);
+  line-height: 1.85;
+  letter-spacing: .02em;
+  -webkit-font-smoothing: antialiased;
+}
+p, li, dd, dt, td, th, .normal_txt {
+  line-height: 1.9;
+}
+b, strong, th, h1, h2, h3, h4, h5, h6,
+.tit_type01, .tit_type02, .tit_type03, .tit_type04, .tit_type05,
+.director_name, .header_nav a, .link_button-nor, .link_button-str {
+  font-weight: 700;
+}
+a { color: var(--lpa-navy); }
+a:hover { color: var(--lpa-orange); }
+
+@media screen and (min-width: 768px) {
+  * { font-size: 15px; }
+  .normal_txt,
+  .contentArea__inner.other p,
+  .contentArea__inner.other li,
+  .contentArea__inner.other td,
+  .contentArea__inner.other th,
+  .contentArea__inner.other dd {
+    font-size: 15px;
+  }
+}
+
+/* ---------- 見出し ---------- */
+.tit_type01, .tit_type02, h2.tit_type03 {
+  color: var(--lpa-navy);
+  letter-spacing: .04em;
+}
+.tit_type01 { line-height: 1.5; }
+.other_tit {
+  background: var(--lpa-pale);
+  border-bottom: 1px solid var(--lpa-line);
+}
+.other_tit p { color: var(--lpa-orange); letter-spacing: .14em; font-size: 13px; font-weight: 700; }
+.tit_type04 {
+  border-left: 5px solid var(--lpa-navy);
+  border-bottom: 1px solid var(--lpa-line);
+  color: var(--lpa-navy);
+}
+.tit_type05 {
+  background: var(--lpa-pale);
+  border-bottom: 2px solid var(--lpa-navy);
+  color: var(--lpa-navy);
+  border-radius: 8px 8px 0 0;
+}
+
+/* ---------- ボタン（角丸のピル型） ---------- */
+.link_button-nor,
+.link_button-str {
+  border-radius: 999px;
+  padding: 14px 28px;
+  font-size: 14px;
+  letter-spacing: .04em;
+  transition: background-color .2s, color .2s, box-shadow .2s;
+  box-shadow: 0 2px 6px rgba(31, 58, 95, .12);
+}
+.link_button-nor { background: var(--lpa-navy); color: #fff; }
+.link_button-nor:hover { background: var(--lpa-navy-dark); color: #fff; }
+.link_button-str { background: var(--lpa-orange); color: #fff; }
+.link_button-str:hover { background: var(--lpa-orange-dark); color: #fff; }
+
+/* ヘッダー右上のボタン: 加入希望=オレンジ、ほかは紺の枠線 */
+.link_area ul li .link_button-nor,
+.link_area ul li:last-child .link_button-str {
+  background: #fff;
+  color: var(--lpa-navy);
+  border: 1px solid #c9d3de;
+  box-shadow: none;
+}
+.link_area ul li .link_button-nor:hover,
+.link_area ul li:last-child .link_button-str:hover {
+  background: var(--lpa-pale);
+  color: var(--lpa-navy);
+}
+.link_area ul li .link_button-nor span,
+.link_area ul li:last-child .link_button-str span { color: inherit; }
+
+/* ---------- ヘッダー ---------- */
+.header_nav-area {
+  border-top: 1px solid var(--lpa-line);
+  border-bottom: 1px solid var(--lpa-line);
+}
+.header_nav a { color: var(--lpa-navy); }
+.menu__second-level {
+  border-radius: 0 0 12px 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(31, 58, 95, .12);
+}
+
+/* ---------- カード・枠 ---------- */
+.three_purpose a,
+.three_purpose li > a,
+.voice_box,
+.book_slider .book_slider-box,
+.common_table,
+.adviser_list,
+.registration_area {
+  border-radius: 14px;
+}
+.three_purpose a {
+  box-shadow: 0 4px 16px rgba(31, 58, 95, .06);
+  transition: transform .2s, box-shadow .2s;
+}
+.three_purpose a:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(31, 58, 95, .10);
+}
+.voice_box {
+  border: 1px solid var(--lpa-line);
+  background: #fff;
+}
+.book_slider .book_slider-box { border-color: var(--lpa-line); }
+.book_name { color: var(--lpa-sub); }
+.advisers img,
+.adviser_img img {
+  border-radius: 12px;
+}
+img.director_photo { border-radius: 16px; }
+
+/* 活動情報のラベル */
+.act_badge { border-radius: 4px; }
+.act_cat { border-radius: 4px; border-color: #c9d3de; color: var(--lpa-navy); }
+
+/* ---------- フッター（紺） ---------- */
+.footer_content {
+  background: var(--lpa-navy-dark);
+  color: #c3cfdd;
+}
+.footer_content a,
+.footer_nav01 li a,
+.footer_nav02 li a,
+.footer_nav03 li a {
+  color: #d5deea;
+}
+.footer_content a:hover,
+.footer_nav01 li a:hover,
+.footer_nav02 li a:hover,
+.footer_nav03 li a:hover {
+  color: #fff;
+}
+.footer_nav01 li a:before,
+.footer_nav02 li a:before,
+.footer_nav03 li a:before {
+  filter: brightness(0) invert(1);
+  opacity: .7;
+}
+.footer_nav02 .footer_heading { color: #fff; }
+.footer_content_left img {
+  filter: brightness(0) invert(1);
+}
+
+/* ---------- 背景のグレーを淡い青に ---------- */
+.three_purpose,
+.info_cont {
+  background: var(--lpa-pale);
+}
+.lpa_map_count { color: var(--lpa-navy); }
+
+/* PAGE TOP とフッターの間の白い隙間をなくす */
+.pagetop.mb_30 { margin-bottom: 0; }
+.footer_content { padding-top: 48px; }

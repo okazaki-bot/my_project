@@ -39,3 +39,6 @@ life-plan-app-資料/
 # 相続シミュレーターは独立repo okazaki-bot/inheritance-simulator で管理
 inheritance-simulator/
 lifeplan-accounts/
+lifeplanadvisor-renewal/backup/
+lifeplanadvisor-renewal/advisor-migration/advisers.json
+lifeplanadvisor-renewal/advisor-migration/page71.html
